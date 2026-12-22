@@ -1,0 +1,89 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    background-color: #0D1214;
+    color: #FAFBF8;
+    font-family: 'Inter', system-ui, sans-serif;
+    overflow-x: clip;
+  }
+
+  body {
+    overflow-x: clip;
+    background-color: #0D1214;
+  }
+}
+
+/* Custom luxury scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #0D1214;
+}
+::-webkit-scrollbar-thumb {
+  background: #2A363B;
+  border-radius: 999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #7B9468;
+}
+
+/* Noise texture overlay for tactile depth */
+.noise-overlay {
+  background-image: radial-gradient(rgba(255, 255, 255, 0.04) 1px, transparent 0);
+  background-size: 24px 24px;
+}
+
+/* Glass panel styles */
+.glass-dark {
+  background: linear-gradient(135deg, rgba(24, 32, 35, 0.78), rgba(13, 18, 20, 0.65));
+  backdrop-filter: blur(18px);
+  -webkit-backdrop-filter: blur(18px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.glass-light {
+  background: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  border: 1px solid rgba(19, 25, 27, 0.08);
+}
+
+/* 3D perspective utility */
+.perspective-1200 {
+  perspective: 1200px;
+}
+
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+
+/* Subtle floating keyframes */
+@keyframes floatSlow {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+.animate-float-slow {
+  animation: floatSlow 5.5s ease-in-out infinite;
+}
+
+.animate-float-delayed {
+  animation: floatSlow 6.5s ease-in-out 1.4s infinite;
+}
+
+/* Glow gradients */
+.sage-glow {
+  box-shadow: 0 0 60px -15px rgba(156, 193, 126, 0.35);
+}
+
+.amber-glow {
+  box-shadow: 0 0 60px -15px rgba(230, 164, 69, 0.35);
+}
